@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "AlgamonTracker",
+    "name": "GPS Tracker",
     "slug": "AlgamonTracker",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -12,12 +12,11 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/images/icon.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.wafool420.AlgamonTracker"
     },
     "web": {
       "output": "static",
@@ -28,15 +27,31 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
+          "backgroundColor": "#172033",
+          "image": "./assets/images/icon.png",
           "imageWidth": 76
+        }
+      ],
+      "expo-web-browser",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow GPS Tracker to scan device pairing QR codes.",
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": true
         }
       ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3e50d14a-03c4-4339-90a4-8255e1c76339"
+      }
     }
   }
 }
